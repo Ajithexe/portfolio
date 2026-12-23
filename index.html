@@ -4,10 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajith A S — AI &amp; Full-Stack Developer</title>
-    <meta name="description" content="Ajith A S is an MSc Computer Science (AI) student in Kerala, India, building machine-learning pipelines and the full-stack products around them.">
-    <meta property="og:title" content="Ajith A S — AI & Full-Stack Developer">
-    <meta property="og:description" content="Machine-learning pipelines, speech and vision systems, and full-stack web products.">
+    <title>Ajith A S — AI / ML Engineer</title>
+    <meta name="description" content="Ajith A S is an AI/ML engineer and MSc Computer Science (AI) student in Kerala, India, building speech, computer-vision and machine-learning systems.">
+    <meta property="og:title" content="Ajith A S — AI / ML Engineer">
+    <meta property="og:description" content="Machine learning, deep learning, speech and computer-vision systems.">
     <meta property="og:image" content="ajith_color.png">
     <meta name="theme-color" content="#f6f6f4">
 
@@ -15,7 +15,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
 
     <style>
@@ -27,11 +27,11 @@
             --ink-2: #3d3e44;
             --muted: #6b6c73;
             --line: rgba(15, 15, 17, 0.09);
-            --accent: #ff2d20;
+            --accent: #e5332a;
             --accent-soft: rgba(255, 45, 32, 0.1);
-            --font-display: 'Outfit', system-ui, sans-serif;
+            --font-display: 'Inter', system-ui, sans-serif;
             --font-body: 'Inter', system-ui, sans-serif;
-            --font-serif: 'Instrument Serif', Georgia, serif;
+            --font-serif: 'Inter', system-ui, sans-serif;
             --font-mono: 'JetBrains Mono', ui-monospace, monospace;
             --ease: cubic-bezier(0.16, 1, 0.3, 1);
             --pad-x: clamp(1.25rem, 6vw, 7rem);
@@ -49,6 +49,7 @@
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
             text-rendering: optimizeLegibility;
+            font-feature-settings: 'cv11', 'ss01', 'ss03';
         }
 
         body { overflow-x: hidden; }
@@ -61,25 +62,6 @@
         .lenis.lenis-stopped { overflow: hidden; }
 
         .container { width: 100%; max-width: calc(var(--maxw) + var(--pad-x) * 2); margin: 0 auto; padding: 0 var(--pad-x); }
-
-        /* ---------- Cursor (fine pointers only) ---------- */
-        .cursor { position: fixed; inset: 0; pointer-events: none; z-index: 9999; display: none; }
-        .has-cursor .cursor { display: block; }
-        .has-cursor, .has-cursor a, .has-cursor button { cursor: none; }
-        .cursor-dot, .cursor-ring {
-            position: absolute; top: 0; left: 0; border-radius: 50%;
-            will-change: transform;
-        }
-        .cursor-dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; background: var(--accent); }
-        .cursor-ring {
-            width: 36px; height: 36px; margin: -18px 0 0 -18px;
-            border: 1px solid rgba(255, 45, 32, 0.45);
-            transition: width .35s var(--ease), height .35s var(--ease), margin .35s var(--ease), background-color .35s ease, border-color .35s ease;
-        }
-        .cursor.is-hover .cursor-ring {
-            width: 64px; height: 64px; margin: -32px 0 0 -32px;
-            background: rgba(255, 45, 32, 0.06); border-color: rgba(255, 45, 32, 0.9);
-        }
 
         /* ---------- Scroll progress ---------- */
         .progress { position: fixed; top: 0; left: 0; height: 2px; width: 100%; background: var(--accent); transform-origin: 0 50%; transform: scaleX(0); z-index: 200; }
@@ -111,7 +93,7 @@
         .menu-open .nav { color: var(--ink); }
         .menu-open .nav.on-dark .menu-btn { background: var(--surface); border-color: var(--line); }
         .menu-open .nav.on-dark .menu-btn span { background: var(--ink); }
-        .nav-brand { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; text-decoration: none; display: flex; align-items: center; gap: .6rem; }
+        .nav-brand { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; letter-spacing: -0.03em; text-decoration: none; display: flex; align-items: center; gap: .6rem; }
         .status { display: inline-flex; align-items: center; gap: .45rem; font: 500 .72rem/1 var(--font-body); color: var(--ink-2); background: var(--surface); border: 1px solid var(--line); padding: .42rem .7rem; border-radius: 99px; }
         .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #10b981; box-shadow: 0 0 0 0 rgba(16, 185, 129, .5); animation: ping 2.4s infinite; }
         @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, .45); } 70%, 100% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); } }
@@ -148,7 +130,7 @@
             clip-path: inset(0 0 100% 0); transition: clip-path .7s var(--ease); pointer-events: none;
         }
         .menu-open .mobile-menu { clip-path: inset(0 0 0 0); pointer-events: auto; }
-        .mobile-menu a.big { font: 800 clamp(2.4rem, 11vw, 3.6rem)/1.1 var(--font-display); text-decoration: none; letter-spacing: -0.03em; display: flex; align-items: baseline; gap: .8rem; padding: .3rem 0; }
+        .mobile-menu a.big { font: 700 clamp(2.2rem, 10vw, 3.2rem)/1.15 var(--font-display); text-decoration: none; letter-spacing: -0.03em; display: flex; align-items: baseline; gap: .8rem; padding: .3rem 0; }
         .mobile-menu a.big small { font: 400 .8rem var(--font-mono); color: var(--muted); }
         .mobile-menu .mm-foot { margin-top: 2.5rem; display: flex; gap: .6rem; flex-wrap: wrap; }
 
@@ -162,17 +144,13 @@
             background: radial-gradient(circle, rgba(255, 45, 32, .07) 0%, rgba(255, 45, 32, 0) 60%);
             pointer-events: none; will-change: transform; z-index: 0;
         }
-        .hero-grain {
-            position: absolute; inset: 0; z-index: 0; opacity: .35; pointer-events: none;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        }
         canvas#webgl-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
 
         .hero-name {
             position: absolute; top: 40%; left: 0; width: 100%; transform: translateY(-50%);
             display: grid; grid-template-columns: 1fr 1fr; align-items: center;
-            font: 900 clamp(2.8rem, 7.8vw, 9.5rem)/1 var(--font-display);
-            letter-spacing: -0.045em; text-transform: uppercase; white-space: nowrap;
+            font: 800 clamp(2.8rem, 7.4vw, 9rem)/1 var(--font-display);
+            letter-spacing: -0.05em; text-transform: uppercase; white-space: nowrap;
             z-index: 1; user-select: none;
         }
         .hero-name .first { text-align: right; padding-right: clamp(2.8rem, 5.5vw, 7rem); color: #d3d3d6; }
@@ -187,8 +165,8 @@
         .hero-bottom { display: contents; }
         .hero-card { position: absolute; left: var(--pad-x); bottom: 11%; max-width: 360px; z-index: 5; }
         .hero-kicker { font: 500 .72rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .9rem; display: block; }
-        .hero-card h2 { font: 700 clamp(1.6rem, 2.1vw, 2.1rem)/1.1 var(--font-display); letter-spacing: -0.025em; margin-bottom: .75rem; }
-        .hero-card h2 em { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+        .hero-card h2 { font: 700 clamp(1.45rem, 1.8vw, 1.8rem)/1.15 var(--font-display); letter-spacing: -0.03em; margin-bottom: .75rem; }
+        .hero-card h2 em { font-style: normal; }
         .hero-card p { font-size: .98rem; color: var(--ink-2); line-height: 1.6; margin-bottom: 1.5rem; }
         .hero-ctas { display: flex; gap: .6rem; flex-wrap: wrap; }
 
@@ -223,19 +201,20 @@
         .sec { padding: clamp(5rem, 11vw, 10rem) 0; }
         .sec-alt { background: var(--bg-alt); }
         .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2rem 4rem; align-items: end; margin-bottom: clamp(3rem, 6vw, 5.5rem); }
-        .label { display: inline-flex; align-items: center; gap: .7rem; font: 500 .74rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.4rem; }
+        .label { display: inline-flex; align-items: center; gap: .7rem; font: 500 .72rem/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.4rem; }
         .label::before { content: ''; width: 26px; height: 1px; background: var(--accent); }
-        .h-sec { font: 800 clamp(2.3rem, 5vw, 4.4rem)/1.02 var(--font-display); letter-spacing: -0.035em; text-wrap: balance; }
-        .h-sec em, .serif { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+        .h-sec { font: 700 clamp(2rem, 3.6vw, 3.25rem)/1.08 var(--font-display); letter-spacing: -0.04em; text-wrap: balance; }
+        .h-sec em { font-style: normal; color: var(--muted); }
+        .serif { font-style: normal; }
         .sec-intro { font-size: clamp(1rem, 1.2vw, 1.12rem); color: var(--ink-2); max-width: 520px; line-height: 1.7; }
 
         .word, .char { display: inline-block; }
 
         /* ---------- Statement ---------- */
         .statement { padding: clamp(6rem, 14vw, 13rem) 0; }
-        .statement-text { font: 700 clamp(1.9rem, 4.6vw, 4.3rem)/1.12 var(--font-display); letter-spacing: -0.035em; max-width: 19ch; text-wrap: balance; }
+        .statement-text { font: 600 clamp(1.6rem, 3.4vw, 3rem)/1.2 var(--font-display); letter-spacing: -0.035em; max-width: 24ch; text-wrap: balance; }
         .statement-text .word { color: #cfcfcc; }
-        .statement-text .serif { font-weight: 400; }
+        
         .statement-sign { margin-top: 2.5rem; font: 500 .78rem var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 
         /* ---------- About ---------- */
@@ -244,13 +223,13 @@
         .about-photo img { width: 100%; height: 115%; object-fit: cover; object-position: 50% 20%; filter: grayscale(1) contrast(1.05); transition: filter .9s ease; will-change: transform; }
         .about-photo:hover img { filter: grayscale(0) contrast(1); }
         .about-photo figcaption { position: absolute; left: 1rem; bottom: 1rem; font: 500 .7rem/1 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; background: rgba(255, 255, 255, .85); backdrop-filter: blur(8px); padding: .55rem .75rem; border-radius: 99px; }
-        .about-lead { font: 600 clamp(1.5rem, 2.4vw, 2.2rem)/1.25 var(--font-display); letter-spacing: -0.025em; margin-bottom: 2rem; text-wrap: balance; }
+        .about-lead { font: 600 clamp(1.4rem, 2.1vw, 1.9rem)/1.3 var(--font-display); letter-spacing: -0.03em; margin-bottom: 2rem; text-wrap: balance; }
         .about-lead em { color: var(--accent); font-style: normal; }
         .about-body p { font-size: 1.06rem; color: var(--ink-2); line-height: 1.8; max-width: 58ch; }
         .about-body p + p { margin-top: 1.2rem; }
         .facts { margin-top: 3rem; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
         .fact { padding: 1.6rem 1rem 0 0; }
-        .fact-num { font: 800 clamp(2.4rem, 4vw, 3.6rem)/1 var(--font-display); letter-spacing: -0.04em; }
+        .fact-num { font: 700 clamp(2.2rem, 3.4vw, 3rem)/1 var(--font-display); letter-spacing: -0.04em; }
         .fact-num sup { font-size: .45em; color: var(--accent); vertical-align: top; margin-left: 2px; }
         .fact-label { margin-top: .5rem; font-size: .85rem; color: var(--muted); }
         .facts-meta { margin-top: 2.5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -262,7 +241,7 @@
         .project.flip .project-copy { order: 2; }
         .p-index { display: flex; align-items: center; gap: .8rem; font: 500 .74rem/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.4rem; }
         .p-index b { color: var(--accent); font-weight: 500; }
-        .p-title { font: 800 clamp(2rem, 3.6vw, 3.3rem)/1.02 var(--font-display); letter-spacing: -0.035em; margin-bottom: 1.2rem; text-wrap: balance; }
+        .p-title { font: 700 clamp(1.75rem, 2.7vw, 2.5rem)/1.1 var(--font-display); letter-spacing: -0.04em; margin-bottom: 1.2rem; text-wrap: balance; }
         .p-lede { font-size: 1.1rem; color: var(--ink-2); line-height: 1.65; margin-bottom: 1.8rem; max-width: 52ch; }
         .p-points { list-style: none; display: grid; gap: .8rem; margin-bottom: 2rem; }
         .p-points li { position: relative; padding-left: 1.5rem; color: var(--ink-2); font-size: .97rem; line-height: 1.6; }
@@ -273,7 +252,7 @@
 
         /* Project visuals */
         .viz {
-            position: relative; border-radius: 20px; overflow: hidden;
+            position: relative; border-radius: 16px; overflow: hidden;
             box-shadow: 0 1px 0 rgba(255, 255, 255, .6) inset, 0 30px 70px -20px rgba(15, 15, 17, .25);
             will-change: transform;
         }
@@ -353,16 +332,16 @@
         .xp::before { content: ''; position: absolute; left: 0; top: -1px; height: 1px; width: 100%; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .8s var(--ease); }
         .xp:hover::before { transform: scaleX(1); }
         .xp-date { font: 500 .82rem/1.5 var(--font-mono); color: var(--muted); padding-top: .2rem; }
-        .xp-role { font: 700 1.35rem/1.2 var(--font-display); letter-spacing: -0.02em; }
+        .xp-role { font: 600 1.2rem/1.3 var(--font-display); letter-spacing: -0.02em; }
         .xp-org { margin-top: .35rem; font-size: .92rem; color: var(--muted); }
         .xp-desc { color: var(--ink-2); font-size: .98rem; line-height: 1.7; }
         .xp-desc .tags { margin: 1rem 0 0; }
 
         /* ---------- Stack ---------- */
         .stack-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-        .stack-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 1.8rem; transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s ease; }
-        .stack-card:hover { transform: translateY(-4px); box-shadow: 0 24px 50px -24px rgba(15, 15, 17, .25); border-color: rgba(255, 45, 32, .3); }
-        .stack-card h3 { display: flex; align-items: center; justify-content: space-between; font: 700 1.15rem/1.2 var(--font-display); letter-spacing: -0.015em; margin-bottom: 1.2rem; }
+        .stack-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 1.6rem; transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s ease; }
+        .stack-card:hover { border-color: rgba(15, 15, 17, .22); box-shadow: 0 12px 30px -18px rgba(15, 15, 17, .25); }
+        .stack-card h3 { display: flex; align-items: center; justify-content: space-between; font: 600 1.05rem/1.2 var(--font-display); letter-spacing: -0.015em; margin-bottom: 1.2rem; }
         .stack-card h3 span { font: 500 .7rem var(--font-mono); color: var(--muted); }
         .stack-card ul { list-style: none; display: flex; flex-wrap: wrap; gap: .45rem; }
         .stack-card li { font-size: .86rem; padding: .45rem .75rem; border-radius: 99px; background: var(--bg); color: var(--ink-2); }
@@ -373,20 +352,20 @@
         .cert-filter-btn:hover { border-color: var(--ink); color: var(--ink); }
         .cert-filter-btn.active { background: var(--ink); border-color: var(--ink); color: #fff; }
         .cert-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
-        .cert-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; cursor: pointer; text-align: left; font: inherit; color: inherit; transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s ease; }
+        .cert-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; cursor: pointer; text-align: left; font: inherit; color: inherit; transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .3s ease; }
         .cert-card.hidden { display: none; }
-        .cert-card:hover { transform: translateY(-6px); box-shadow: 0 26px 56px -26px rgba(15, 15, 17, .3); border-color: rgba(255, 45, 32, .3); }
-        .cert-preview { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #ecece9; border-bottom: 1px solid var(--line); }
-        .cert-preview img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .8s var(--ease); }
-        .cert-card:hover .cert-preview img { transform: scale(1.04); }
-        .cert-overlay { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(15, 15, 17, .35); opacity: 0; transition: opacity .35s ease; }
+        .cert-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -22px rgba(15, 15, 17, .3); border-color: rgba(15, 15, 17, .2); }
+        .cert-preview { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #f1f1ee; border-bottom: 1px solid var(--line); padding: 1rem; }
+        .cert-preview img { width: 100%; height: 100%; object-fit: contain; border-radius: 4px; filter: drop-shadow(0 6px 14px rgba(15, 15, 17, .12)); transition: transform .8s var(--ease); }
+        .cert-card:hover .cert-preview img { transform: scale(1.02); }
+        .cert-overlay { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(15, 15, 17, .25); opacity: 0; transition: opacity .35s ease; }
         .cert-overlay span { display: inline-flex; align-items: center; gap: .45rem; font: 600 .82rem/1 var(--font-body); background: #fff; color: var(--ink); padding: .7rem 1.1rem; border-radius: 99px; transform: translateY(8px); transition: transform .45s var(--ease); }
         .cert-card:hover .cert-overlay { opacity: 1; }
         .cert-card:hover .cert-overlay span { transform: none; }
         .cert-info { padding: 1.5rem; display: flex; flex-direction: column; flex: 1; }
         .cert-issuer { display: flex; align-items: center; gap: .5rem; font: 500 .7rem/1.3 var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: .7rem; }
         .cert-issuer i { width: 7px; height: 7px; border-radius: 50%; flex: none; }
-        .cert-name { font: 700 1.25rem/1.25 var(--font-display); letter-spacing: -0.015em; margin-bottom: 1rem; }
+        .cert-name { font: 600 1.1rem/1.35 var(--font-display); letter-spacing: -0.02em; margin-bottom: 1rem; }
         .cert-info .tags { margin-bottom: 1.2rem; }
         .cert-footer { margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; font: 500 .72rem/1.3 var(--font-mono); color: var(--muted); }
         .cert-footer b { color: var(--accent); font-weight: 500; text-align: right; }
@@ -403,11 +382,11 @@
         .contact { background: #0f0f11; color: #f4f4f2; padding: clamp(6rem, 13vw, 11rem) 0 2.5rem; overflow: hidden; }
         .contact .label { color: #8d8d93; }
         .contact-glow { position: absolute; left: 50%; top: 40%; width: 80vmax; height: 80vmax; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255, 45, 32, .16) 0%, rgba(255, 45, 32, 0) 55%); pointer-events: none; }
-        .contact-title { font: 800 clamp(2.8rem, 8.2vw, 8rem)/.98 var(--font-display); letter-spacing: -0.045em; max-width: 12ch; }
-        .contact-title em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--accent); letter-spacing: -0.02em; }
+        .contact-title { font: 700 clamp(2.4rem, 5.6vw, 5.2rem)/1.04 var(--font-display); letter-spacing: -0.045em; max-width: 14ch; }
+        .contact-title em { font-style: normal; color: #8d8d93; }
         .contact-sub { margin-top: 2rem; font-size: 1.1rem; color: #b4b4b9; max-width: 48ch; line-height: 1.7; }
         .mail { margin-top: 3.5rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
-        .mail a { font: 600 clamp(1.3rem, 3.2vw, 2.6rem)/1.1 var(--font-display); letter-spacing: -0.02em; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat; padding-bottom: .3rem; transition: background-size .6s var(--ease), color .3s ease; }
+        .mail a { font: 600 clamp(1.2rem, 2.4vw, 2rem)/1.1 var(--font-display); letter-spacing: -0.02em; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 2px no-repeat; padding-bottom: .3rem; transition: background-size .6s var(--ease), color .3s ease; }
         .mail a:hover { background-size: 100% 2px; color: #fff; }
         .copy-btn { font: 500 .78rem/1 var(--font-mono); padding: .65rem .95rem; border-radius: 99px; border: 1px solid #2f2f35; background: transparent; color: #d4d4d8; cursor: pointer; transition: border-color .3s ease, color .3s ease; }
         .copy-btn:hover { border-color: #f4f4f2; color: #fff; }
@@ -491,10 +470,6 @@
 <body>
     <script>document.documentElement.classList.add('js');</script>
 
-    <div class="cursor" aria-hidden="true">
-        <div class="cursor-ring"></div>
-        <div class="cursor-dot"></div>
-    </div>
     <div class="progress" aria-hidden="true"></div>
 
     <!-- Navigation -->
@@ -532,7 +507,6 @@
         <!-- ============ HERO ============ -->
         <section class="hero" aria-label="Introduction">
             <div class="hero-glow" aria-hidden="true"></div>
-            <div class="hero-grain" aria-hidden="true"></div>
             <canvas id="webgl-canvas" aria-hidden="true"></canvas>
 
             <h1 class="hero-name" aria-label="Ajith A S">
@@ -548,8 +522,8 @@
             <div class="hero-bottom">
                 <div class="hero-card">
                     <span class="hero-kicker">MSc AI · Kerala, India</span>
-                    <h2>AI &amp; Full-Stack <em>Developer</em></h2>
-                    <p>I build machine-learning pipelines and the full-stack products that put them in people's hands.</p>
+                    <h2>AI / ML Engineer</h2>
+                    <p>I build machine-learning systems: speech pipelines, computer vision, and models that hold up outside the notebook.</p>
                     <div class="hero-ctas">
                         <a href="#work" class="btn btn-dark">See my work
                             <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
@@ -584,7 +558,7 @@
         <!-- ============ STATEMENT ============ -->
         <section class="statement" aria-label="Statement">
             <div class="container">
-                <p class="statement-text">I build AI that leaves the notebook. Speech pipelines, vision models, and the <span class="serif">full-stack products</span> that put them to work.</p>
+                <p class="statement-text">I build AI that leaves the notebook. Speech pipelines, vision models, and <span class="serif">machine-learning systems</span> that work in the real world.</p>
                 <p class="statement-sign">— Ajith A S</p>
             </div>
         </section>
@@ -599,10 +573,10 @@
 
                 <div>
                     <span class="label">01 — About</span>
-                    <h2 class="about-lead split">Working where <em>artificial intelligence</em> meets full-stack engineering.</h2>
+                    <h2 class="about-lead split">Building <em>machine-learning systems</em> that work outside the notebook.</h2>
                     <div class="about-body fade-up">
                         <p>I'm studying for an MSc in Computer Science, specialising in Artificial Intelligence, at Sacred Hearts College, Thevara. Before that I completed a Bachelor of Computer Applications at Nirmala Arts &amp; Science College, Mulanthuruthy.</p>
-                        <p>Most of what I build sits between a model and a person: a dubbing engine that translates speech and re-animates lips, and a MERN platform that handles real payments and matches volunteers to missions. I work mainly in Python, Java, JavaScript and Dart.</p>
+                        <p>Most of what I build is applied machine learning: a dubbing engine that chains speech translation, zero-shot voice cloning and lip-sync models into one pipeline, and an AI module that scores and matches volunteers to missions. I work mainly in Python and PyTorch, alongside Java, JavaScript and Dart.</p>
                         <p>Alongside my studies I've interned in AI, QA testing and PHP development, completed Deloitte Australia's Data Analytics and Cyber job simulations, and earned certificates in AWS's Fundamentals of Machine Learning and Artificial Intelligence and Cisco's Introduction to Cybersecurity. I speak English, Malayalam and Tamil.</p>
                     </div>
 
@@ -628,7 +602,7 @@
                         <span class="label">02 — Selected work</span>
                         <h2 class="h-sec split">Things I've <em>built</em></h2>
                     </div>
-                    <p class="sec-intro fade-up">Two projects that go from raw input to something people can use: one turns a video into another language, the other moves money and volunteers to where they're needed.</p>
+                    <p class="sec-intro fade-up">Two projects where machine learning does the heavy lifting: a multi-model pipeline that dubs video into new languages, and an AI matching module inside a working donation platform.</p>
                 </div>
 
                 <!-- Project 1 -->
@@ -679,17 +653,17 @@
                 <!-- Project 2 -->
                 <article class="project flip">
                     <div class="project-copy">
-                        <div class="p-index"><b>02</b> Full-stack · Payments · AI matching</div>
-                        <h3 class="p-title split">Nonprofit Donation &amp; Volunteer Platform</h3>
-                        <p class="p-lede fade-up">A MERN platform that connects donors, volunteers and the people who need help, with payments, receipts and volunteer matching built in.</p>
+                        <div class="p-index"><b>02</b> Applied ML · AI matching · Platform</div>
+                        <h3 class="p-title split">AI Volunteer Matching for a Nonprofit Platform</h3>
+                        <p class="p-lede fade-up">An AI matching module that scores applicants on skills, availability and background to suggest the best volunteers for each mission, built into a live donation and volunteer platform.</p>
                         <ul class="p-points fade-up">
-                            <li><strong>JWT authentication</strong> with separate donor and admin dashboards.</li>
-                            <li><strong>AI matching module</strong> that scores applicants on skills, availability and background to suggest the best volunteers for each mission.</li>
+                            <li><strong>AI matching module</strong> that scores every applicant on skills, availability and background and ranks the best fit for each mission.</li>
+                            <li><strong>Deployed end to end</strong> on a MERN stack with JWT authentication and separate donor and admin dashboards.</li>
                             <li><strong>Razorpay payments</strong> by UPI, card and netbanking, with dynamic UPI QR codes, automated tax receipts and a donation history.</li>
                             <li><strong>Verified emergency requests:</strong> document upload, admin approval, and a public directory of live causes with real-time progress.</li>
                         </ul>
                         <div class="tags fade-up">
-                            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Razorpay</span><span class="tag">JWT</span>
+                            <span class="tag">AI matching</span><span class="tag">Scoring &amp; ranking</span><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">Razorpay</span>
                         </div>
                         <a href="https://non-profit-oraganization-website.vercel.app" target="_blank" rel="noopener" class="btn btn-dark fade-up">Visit live site
                             <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
@@ -796,20 +770,20 @@
                         <span class="label">04 — Stack</span>
                         <h2 class="h-sec split">Tools I <em>reach for</em></h2>
                     </div>
-                    <p class="sec-intro fade-up">From training and running models to shipping the web and mobile apps around them.</p>
+                    <p class="sec-intro fade-up">Machine learning first, with the engineering skills to take models from experiment to a working product.</p>
                 </div>
 
                 <div class="stack-grid">
                     <div class="stack-card fade-up">
                         <h3>AI &amp; Machine Learning <span>01</span></h3>
-                        <ul><li>PyTorch</li><li>Deep learning</li><li>Computer vision</li><li>Google ML Kit</li><li>Whisper</li><li>NLLB-200</li><li>Prompt engineering</li></ul>
+                        <ul><li>Machine learning</li><li>Deep learning</li><li>PyTorch</li><li>Computer vision</li><li>NLP</li><li>Speech AI</li><li>Whisper</li><li>NLLB-200</li><li>OpenVoice V2</li><li>Wav2Lip</li><li>Google ML Kit</li><li>Prompt engineering</li></ul>
                     </div>
                     <div class="stack-card fade-up">
                         <h3>Languages <span>02</span></h3>
                         <ul><li>Python</li><li>Java</li><li>JavaScript</li><li>Dart</li><li>PHP</li></ul>
                     </div>
                     <div class="stack-card fade-up">
-                        <h3>Web &amp; Mobile <span>03</span></h3>
+                        <h3>Deployment &amp; Apps <span>03</span></h3>
                         <ul><li>React</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Tailwind CSS</li><li>Flutter</li></ul>
                     </div>
                     <div class="stack-card fade-up">
@@ -907,7 +881,7 @@
                         <div class="cert-info">
                             <div class="cert-issuer"><i style="background:#f57c00"></i>NOSCE Techno Solutions · AICTE</div>
                             <div class="cert-name">PHP Web Development Internship</div>
-                            <div class="tags"><span class="tag">PHP</span><span class="tag">Full-stack</span><span class="tag">Databases</span></div>
+                            <div class="tags"><span class="tag">PHP</span><span class="tag">Web development</span><span class="tag">Databases</span></div>
                             <div class="cert-footer"><span>Jun – Oct 2023</span><b>No. NTS23062</b></div>
                         </div>
                     </button>
@@ -947,7 +921,7 @@
             <div class="container" style="position:relative">
                 <span class="label">06 — Contact</span>
                 <h2 class="contact-title split">Let's build something <em>intelligent.</em></h2>
-                <p class="contact-sub fade-up">I'm open to internships and early-career roles in AI, data and software engineering. Email is the quickest way to reach me.</p>
+                <p class="contact-sub fade-up">I'm open to internships and early-career roles in AI, machine learning and data. Email is the quickest way to reach me.</p>
 
                 <div class="mail fade-up">
                     <a href="mailto:ajithsiju3@gmail.com">ajithsiju3@gmail.com</a>
@@ -1016,7 +990,6 @@
             return out;
         }
         const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
         const isMobile = () => window.innerWidth <= 768;
 
         gsap.registerPlugin(ScrollTrigger);
@@ -1085,24 +1058,7 @@
             if (lenis) open ? lenis.stop() : lenis.start();
         });
 
-        /* ---------------- Cursor ---------------- */
         const pointer = { x: window.innerWidth / 2, y: window.innerHeight / 2, moved: true };
-        const cursor = document.querySelector('.cursor');
-        if (finePointer) {
-            document.documentElement.classList.add('has-cursor');
-            const dot = cursor.querySelector('.cursor-dot');
-            const ring = cursor.querySelector('.cursor-ring');
-            const dotX = gsap.quickSetter(dot, 'x', 'px'), dotY = gsap.quickSetter(dot, 'y', 'px');
-            const ringX = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3.out' });
-            const ringY = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3.out' });
-            window.addEventListener('pointermove', (e) => { dotX(e.clientX); dotY(e.clientY); ringX(e.clientX); ringY(e.clientY); }, { passive: true });
-            const interactive = 'a, button, .cert-card, .stack-card, .hero-name .first';
-            document.addEventListener('pointerover', (e) => { if (e.target.closest(interactive)) cursor.classList.add('is-hover'); });
-            document.addEventListener('pointerout', (e) => { if (e.target.closest(interactive) && !(e.relatedTarget && e.relatedTarget.closest && e.relatedTarget.closest(interactive))) cursor.classList.remove('is-hover'); });
-            document.addEventListener('mouseleave', () => gsap.to(cursor, { opacity: 0, duration: .3 }));
-            document.addEventListener('mouseenter', () => gsap.to(cursor, { opacity: 1, duration: .3 }));
-        }
-
         const setPointer = (x, y) => { pointer.x = x; pointer.y = y; pointer.moved = true; };
         window.addEventListener('pointermove', (e) => setPointer(e.clientX, e.clientY), { passive: true });
         window.addEventListener('touchstart', (e) => { const t = e.touches[0]; if (t) setPointer(t.clientX, t.clientY); }, { passive: true });
@@ -1202,60 +1158,8 @@
             });
             loader.load('ajith_color.png', (t) => { portraitMaterial.uniforms.u_textureB.value = prep(t); onLoaded(); });
 
-            /* Particles: all motion computed on the GPU */
-            const count = window.innerWidth < 768 ? 60 : 140;
-            const base = new Float32Array(count * 3);
-            const params = new Float32Array(count * 4);
-            for (let i = 0; i < count; i++) {
-                base[i * 3] = (Math.random() - 0.5) * 5.0;
-                base[i * 3 + 1] = (Math.random() - 0.5) * 3.5;
-                base[i * 3 + 2] = Math.random() * 4.0 - 2.5;
-                params[i * 4] = Math.random() * 0.4 + 0.1;      // freq
-                params[i * 4 + 1] = Math.random() * Math.PI * 2; // phase
-                params[i * 4 + 2] = Math.random() * 0.08 + 0.02; // amp
-                params[i * 4 + 3] = Math.random() * 0.12 + 0.04; // z speed
-            }
-            const pGeo = new THREE.BufferGeometry();
-            pGeo.setAttribute('position', new THREE.BufferAttribute(base, 3));
-            pGeo.setAttribute('aParams', new THREE.BufferAttribute(params, 4));
-            const pMat = new THREE.ShaderMaterial({
-                uniforms: { u_time: { value: 0 }, u_mouse: { value: new THREE.Vector3(0, 0, 0) }, u_fade: { value: 1 }, u_pr: { value: renderer.getPixelRatio() } },
-                vertexShader: `
-                    uniform float u_time; uniform vec3 u_mouse; uniform float u_pr;
-                    attribute vec4 aParams;
-                    varying float vAlpha;
-                    void main() {
-                        vec3 p = position;
-                        float w = sin(u_time * aParams.x + aParams.y) * aParams.z;
-                        p.x += w * 0.6; p.y += w;
-                        p.z = mod(position.z + 2.5 + u_time * aParams.w, 4.0) - 2.5;
-                        float d = distance(p, u_mouse);
-                        if (d < 2.0) p = mix(p, u_mouse, (1.0 - d / 2.0) * 0.16);
-                        vAlpha = smoothstep(-2.5, 0.5, p.z) * 0.65 * smoothstep(1.5, 1.1, p.z);
-                        vec4 mv = modelViewMatrix * vec4(p, 1.0);
-                        gl_PointSize = (12.0 / -mv.z) * (1.0 + sin(u_time * 2.5 + p.x) * 0.2) * u_pr * 0.6;
-                        gl_Position = projectionMatrix * mv;
-                    }
-                `,
-                fragmentShader: `
-                    uniform float u_fade;
-                    varying float vAlpha;
-                    void main() {
-                        float d = length(gl_PointCoord - 0.5);
-                        if (d > 0.5) discard;
-                        vec3 col = mix(vec3(0.08, 0.08, 0.12), vec3(0.88, 0.16, 0.11), gl_PointCoord.y);
-                        gl_FragColor = vec4(col, smoothstep(0.5, 0.0, d) * vAlpha * 1.5 * u_fade);
-                    }
-                `,
-                transparent: true,
-                depthWrite: false
-            });
-            scene.add(new THREE.Points(pGeo, pMat));
-
             const raycaster = new THREE.Raycaster();
             const ndc = new THREE.Vector2();
-            const plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
-            const hit3D = new THREE.Vector3();
             let hoverTarget = 0;
 
             function resize() {
@@ -1272,18 +1176,14 @@
                 portraitMaterial.uniforms.u_planeSize.value.set(pw, ph);
             }
 
-            const start = performance.now();
             function frame() {
                 if (!heroVisible || document.hidden) return;
-                const t = (performance.now() - start) / 1000;
                 const rect = canvas.getBoundingClientRect();
 
                 if (pointer.moved) {
                     pointer.moved = false;
                     ndc.set(((pointer.x - rect.left) / rect.width) * 2 - 1, -((pointer.y - rect.top) / rect.height) * 2 + 1);
                     raycaster.setFromCamera(ndc, camera);
-                    raycaster.ray.intersectPlane(plane, hit3D);
-                    pMat.uniforms.u_mouse.value.copy(hit3D);
                     const hit = portrait.visible ? raycaster.intersectObject(portrait)[0] : null;
                     hoverTarget = hit ? 1 : 0;
                     if (hit) portrait.userData.uv = hit.uv;
@@ -1297,8 +1197,6 @@
 
                 const fade = 1 - Math.min(Math.max((window.scrollY - 150) / (hero.clientHeight * 0.55), 0), 1);
                 u.u_fade.value = fade;
-                pMat.uniforms.u_fade.value = fade;
-                pMat.uniforms.u_time.value = reduceMotion ? 0 : t;
 
                 renderer.render(scene, camera);
             }

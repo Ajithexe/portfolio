@@ -1,4 +1,4 @@
-# Ajith A S — AI & Full Stack Developer Portfolio
+# Ajith A S — AI / ML Engineer Portfolio
 
 An interactive portfolio with a WebGL portrait reveal, Lenis smooth scrolling, GSAP scroll animations, and verified credentials.
 
@@ -13,7 +13,7 @@ An interactive portfolio with a WebGL portrait reveal, Lenis smooth scrolling, G
 
 ## 📁 Key Highlights
 - **Zero Shot Dubbing Engine:** Multimodal pipeline with PyTorch, OpenVoice V2, NLLB 200, Wav2Lip.
-- **Nonprofit Platform:** Full stack MERN donation platform with Razorpay and JWT authentication.
+- **AI Volunteer Matching:** Scores and ranks volunteers for each mission inside a live MERN donation platform.
 - **Verified Credentials:** AWS Fundamentals of ML & AI, Cisco Introduction to Cybersecurity, Deloitte Australia Cyber and Data Analytics simulations, and AI, QA and PHP internships.
 
 ---
