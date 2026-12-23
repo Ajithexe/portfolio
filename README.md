@@ -14,7 +14,7 @@ An interactive portfolio with a WebGL portrait reveal, Lenis smooth scrolling, G
 ## 📁 Key Highlights
 - **Zero Shot Dubbing Engine:** Multimodal pipeline with PyTorch, OpenVoice V2, NLLB 200, Wav2Lip.
 - **Nonprofit Platform:** Full stack MERN donation platform with Razorpay and JWT authentication.
-- **Verified Credentials:** Deloitte Australia Cyber Simulation, Data Analytics, and specialized AI & QA engineering internships.
+- **Verified Credentials:** AWS Fundamentals of ML & AI, Deloitte Australia Cyber and Data Analytics simulations, and AI, QA and PHP internships.
 
 ---
 © 2026 Ajith A S. All rights reserved.
