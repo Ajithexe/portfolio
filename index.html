@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajith A S — AI / ML Engineer</title>
-    <meta name="description" content="Ajith A S is an AI/ML engineer and MSc Computer Science (AI) student in Kerala, India, building speech, computer-vision and machine-learning systems.">
-    <meta property="og:title" content="Ajith A S — AI / ML Engineer">
+    <title>Ajith A S | AI / ML Intern</title>
+    <meta name="description" content="Ajith A S is an AI / ML intern and MSc Computer Science (AI) student in Kerala, India, building speech, computer vision and machine learning systems.">
+    <meta property="og:title" content="Ajith A S | AI / ML Intern">
     <meta property="og:description" content="Machine learning, deep learning, speech and computer-vision systems.">
     <meta property="og:image" content="ajith_color.png">
     <meta name="theme-color" content="#f6f6f4">
@@ -201,14 +201,16 @@
         .sec { padding: clamp(5rem, 11vw, 10rem) 0; }
         .sec-alt { background: var(--bg-alt); }
         .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2rem 4rem; align-items: end; margin-bottom: clamp(3rem, 6vw, 5.5rem); }
-        .label { display: inline-flex; align-items: center; gap: .7rem; font: 500 .72rem/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.4rem; }
-        .label::before { content: ''; width: 26px; height: 1px; background: var(--accent); }
+        .label { display: inline-flex; align-items: center; gap: .6rem; font: 500 .72rem/1 var(--font-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.4rem; }
+        .label b { color: var(--accent); font-weight: 500; }
         .h-sec { font: 700 clamp(2rem, 3.6vw, 3.25rem)/1.08 var(--font-display); letter-spacing: -0.04em; text-wrap: balance; }
         .h-sec em { font-style: normal; color: var(--muted); }
         .serif { font-style: normal; }
         .sec-intro { font-size: clamp(1rem, 1.2vw, 1.12rem); color: var(--ink-2); max-width: 520px; line-height: 1.7; }
 
         .word, .char { display: inline-block; }
+        .wm { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .14em; margin-bottom: -.14em; }
+        .js .reveal-clip { clip-path: inset(100% 0% 0% 0% round 16px); }
 
         /* ---------- Statement ---------- */
         .statement { padding: clamp(6rem, 14vw, 13rem) 0; }
@@ -245,7 +247,7 @@
         .p-lede { font-size: 1.1rem; color: var(--ink-2); line-height: 1.65; margin-bottom: 1.8rem; max-width: 52ch; }
         .p-points { list-style: none; display: grid; gap: .8rem; margin-bottom: 2rem; }
         .p-points li { position: relative; padding-left: 1.5rem; color: var(--ink-2); font-size: .97rem; line-height: 1.6; }
-        .p-points li::before { content: ''; position: absolute; left: 0; top: .62em; width: 8px; height: 1.5px; background: var(--accent); }
+        .p-points li::before { content: ''; position: absolute; left: .1rem; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); opacity: .85; }
         .p-points strong { color: var(--ink); font-weight: 600; }
         .tags { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 2rem; }
         .tag { font: 500 .72rem/1 var(--font-mono); padding: .5rem .7rem; border-radius: 6px; background: rgba(15, 15, 17, .05); color: var(--ink-2); }
@@ -381,7 +383,7 @@
         /* ---------- Contact ---------- */
         .contact { background: #0f0f11; color: #f4f4f2; padding: clamp(6rem, 13vw, 11rem) 0 2.5rem; overflow: hidden; }
         .contact .label { color: #8d8d93; }
-        .contact-glow { position: absolute; left: 50%; top: 40%; width: 80vmax; height: 80vmax; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(255, 45, 32, .16) 0%, rgba(255, 45, 32, 0) 55%); pointer-events: none; }
+        .contact-glow { position: absolute; left: 50%; top: 40%; width: 80vmax; height: 80vmax; margin: -40vmax 0 0 -40vmax; background: radial-gradient(circle, rgba(255, 45, 32, .16) 0%, rgba(255, 45, 32, 0) 55%); pointer-events: none; }
         .contact-title { font: 700 clamp(2.4rem, 5.6vw, 5.2rem)/1.04 var(--font-display); letter-spacing: -0.045em; max-width: 14ch; }
         .contact-title em { font-style: normal; color: #8d8d93; }
         .contact-sub { margin-top: 2rem; font-size: 1.1rem; color: #b4b4b9; max-width: 48ch; line-height: 1.7; }
@@ -400,7 +402,8 @@
         .footer a:hover { color: #fff; }
 
         /* ---------- Reveal helpers ---------- */
-        .js .fade-up { opacity: 0; transform: translateY(28px); }
+        .js .fade-up { opacity: 0; transform: translateY(22px); }
+        .js .stack-card.fade-up, .js .cert-card.fade-up, .js .xp.fade-up { transform: translateY(36px) scale(.985); }
 
         /* ---------- Responsive ---------- */
         @media (max-width: 1100px) {
@@ -522,8 +525,8 @@
             <div class="hero-bottom">
                 <div class="hero-card">
                     <span class="hero-kicker">MSc AI · Kerala, India</span>
-                    <h2>AI / ML Engineer</h2>
-                    <p>I build machine-learning systems: speech pipelines, computer vision, and models that hold up outside the notebook.</p>
+                    <h2>AI / ML Intern</h2>
+                    <p>MSc AI student building machine learning systems: speech pipelines, computer vision, and models that hold up outside the notebook.</p>
                     <div class="hero-ctas">
                         <a href="#work" class="btn btn-dark">See my work
                             <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
@@ -558,22 +561,21 @@
         <!-- ============ STATEMENT ============ -->
         <section class="statement" aria-label="Statement">
             <div class="container">
-                <p class="statement-text">I build AI that leaves the notebook. Speech pipelines, vision models, and <span class="serif">machine-learning systems</span> that work in the real world.</p>
-                <p class="statement-sign">— Ajith A S</p>
+                <p class="statement-text">I build AI that leaves the notebook. Speech pipelines, vision models, and <span class="serif">machine learning systems</span> that work in the real world.</p>
             </div>
         </section>
 
         <!-- ============ ABOUT ============ -->
         <section class="sec sec-alt" id="about">
             <div class="container about-grid">
-                <figure class="about-photo fade-up">
+                <figure class="about-photo reveal-clip">
                     <img src="ajith_color.png" alt="Portrait of Ajith A S" loading="lazy" width="420" height="646">
                     <figcaption>Kerala, India</figcaption>
                 </figure>
 
                 <div>
-                    <span class="label">01 — About</span>
-                    <h2 class="about-lead split">Building <em>machine-learning systems</em> that work outside the notebook.</h2>
+                    <span class="label"><b>01</b>About</span>
+                    <h2 class="about-lead split">Building <em>machine learning systems</em> that work outside the notebook.</h2>
                     <div class="about-body fade-up">
                         <p>I'm studying for an MSc in Computer Science, specialising in Artificial Intelligence, at Sacred Hearts College, Thevara. Before that I completed a Bachelor of Computer Applications at Nirmala Arts &amp; Science College, Mulanthuruthy.</p>
                         <p>Most of what I build is applied machine learning: a dubbing engine that chains speech translation, zero-shot voice cloning and lip-sync models into one pipeline, and an AI module that scores and matches volunteers to missions. I work mainly in Python and PyTorch, alongside Java, JavaScript and Dart.</p>
@@ -599,7 +601,7 @@
             <div class="container">
                 <div class="sec-head">
                     <div>
-                        <span class="label">02 — Selected work</span>
+                        <span class="label"><b>02</b>Selected work</span>
                         <h2 class="h-sec split">Things I've <em>built</em></h2>
                     </div>
                     <p class="sec-intro fade-up">Two projects where machine learning does the heavy lifting: a multi-model pipeline that dubs video into new languages, and an AI matching module inside a working donation platform.</p>
@@ -622,7 +624,7 @@
                         </div>
                     </div>
 
-                    <div class="viz-wrap fade-up"><div class="viz viz-dub anim" aria-hidden="true">
+                    <div class="viz-wrap reveal-clip"><div class="viz viz-dub anim" aria-hidden="true">
                         <div class="viz-bar"><i></i><i></i><i></i><span>dubbing-engine · pipeline</span></div>
                         <div class="dub-body">
                             <div class="wave-row">
@@ -670,7 +672,7 @@
                         </a>
                     </div>
 
-                    <div class="viz-wrap fade-up"><div class="viz viz-np anim" aria-hidden="true">
+                    <div class="viz-wrap reveal-clip"><div class="viz viz-np anim" aria-hidden="true">
                         <div class="viz-bar"><i></i><i></i><i></i><span class="url">non-profit-oraganization-website.vercel.app</span></div>
                         <div class="np-body">
                             <div class="np-card">
@@ -715,7 +717,7 @@
             <div class="container">
                 <div class="sec-head">
                     <div>
-                        <span class="label">03 — Experience</span>
+                        <span class="label"><b>03</b>Experience</span>
                         <h2 class="h-sec split">Where I've <em>worked</em> and studied</h2>
                     </div>
                     <p class="sec-intro fade-up">Three internships across AI, quality assurance and web development, alongside a degree in computer applications and a master's in AI.</p>
@@ -731,14 +733,14 @@
                         </div>
                     </div>
                     <div class="xp fade-up">
-                        <div class="xp-date">Sep – Oct 2023</div>
+                        <div class="xp-date">Sep to Oct 2023</div>
                         <div><div class="xp-role">Artificial Intelligence Intern</div><div class="xp-org">Academor × Flutura Business Solutions</div></div>
                         <div class="xp-desc">A two-month AI internship built around mentor-guided projects, focused on how AI is applied in industry rather than only in theory. Recognised as an energetic, quick-learning member of the cohort.
                             <div class="tags"><span class="tag">Machine learning</span><span class="tag">Deep learning</span></div>
                         </div>
                     </div>
                     <div class="xp fade-up">
-                        <div class="xp-date">Jun – Oct 2023</div>
+                        <div class="xp-date">Jun to Oct 2023</div>
                         <div><div class="xp-role">PHP Developer Intern</div><div class="xp-org">NOSCE Techno Solutions</div></div>
                         <div class="xp-desc">Delivered a live PHP project from start to finish, working directly with the team on requirements, build and rollout.
                             <div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span></div>
@@ -767,7 +769,7 @@
             <div class="container">
                 <div class="sec-head">
                     <div>
-                        <span class="label">04 — Stack</span>
+                        <span class="label"><b>04</b>Stack</span>
                         <h2 class="h-sec split">Tools I <em>reach for</em></h2>
                     </div>
                     <p class="sec-intro fade-up">Machine learning first, with the engineering skills to take models from experiment to a working product.</p>
@@ -807,7 +809,7 @@
             <div class="container">
                 <div class="sec-head">
                     <div>
-                        <span class="label">05 — Credentials</span>
+                        <span class="label"><b>05</b>Credentials</span>
                         <h2 class="h-sec split">Verified <em>credentials</em></h2>
                     </div>
                     <p class="sec-intro fade-up">Course certificates, internship certificates and industry job simulations. Click any card to view the full certificate.</p>
@@ -856,7 +858,7 @@
                             <div class="cert-issuer"><i style="background:#e53935"></i>Academor &amp; Flutura</div>
                             <div class="cert-name">Artificial Intelligence Internship</div>
                             <div class="tags"><span class="tag">Deep learning</span><span class="tag">AI engineering</span><span class="tag">Neural networks</span></div>
-                            <div class="cert-footer"><span>Sep – Oct 2023</span><b>ID ACM23 3297</b></div>
+                            <div class="cert-footer"><span>Sep to Oct 2023</span><b>ID ACM23 3297</b></div>
                         </div>
                     </button>
 
@@ -882,7 +884,7 @@
                             <div class="cert-issuer"><i style="background:#f57c00"></i>NOSCE Techno Solutions · AICTE</div>
                             <div class="cert-name">PHP Web Development Internship</div>
                             <div class="tags"><span class="tag">PHP</span><span class="tag">Web development</span><span class="tag">Databases</span></div>
-                            <div class="cert-footer"><span>Jun – Oct 2023</span><b>No. NTS23062</b></div>
+                            <div class="cert-footer"><span>Jun to Oct 2023</span><b>No. NTS23062</b></div>
                         </div>
                     </button>
 
@@ -919,7 +921,7 @@
         <section class="contact" id="contact">
             <div class="contact-glow" aria-hidden="true"></div>
             <div class="container" style="position:relative">
-                <span class="label">06 — Contact</span>
+                <span class="label"><b>06</b>Contact</span>
                 <h2 class="contact-title split">Let's build something <em>intelligent.</em></h2>
                 <p class="contact-sub fade-up">I'm open to internships and early-career roles in AI, machine learning and data. Email is the quickest way to reach me.</p>
 
@@ -979,7 +981,11 @@
                                 const sp = document.createElement('span');
                                 sp.className = mode === 'chars' ? 'char' : 'word';
                                 sp.textContent = txt;
-                                frag.appendChild(sp); out.push(sp);
+                                if (mode === 'mask') {
+                                    const m = document.createElement('span');
+                                    m.className = 'wm'; m.appendChild(sp); frag.appendChild(m);
+                                } else frag.appendChild(sp);
+                                out.push(sp);
                             });
                         });
                         n.replaceWith(frag);
@@ -1219,10 +1225,10 @@
         /* ---------------- Hero intro + scroll parallax ---------------- */
         const heroChars = [...document.querySelectorAll('.hero-name span')].flatMap((el) => splitText(el, 'chars'));
         if (!reduceMotion) {
-            gsap.from(heroChars, { yPercent: 110, opacity: 0, duration: 1.2, stagger: 0.035, ease: 'power4.out', delay: 0.25 });
-            gsap.from('.hero-card > *', { y: 24, opacity: 0, duration: 1, stagger: 0.08, ease: 'power3.out', delay: 0.7 });
-            gsap.from('.hero-social .pill', { x: isMobile() ? 0 : 30, y: isMobile() ? 20 : 0, opacity: 0, duration: 1, stagger: 0.06, ease: 'power3.out', delay: 0.8 });
-            gsap.from('.nav', { y: -20, opacity: 0, duration: 1, ease: 'power3.out', delay: 0.1 });
+            gsap.from(heroChars, { yPercent: 60, opacity: 0, duration: 1.5, stagger: 0.045, ease: 'expo.out', delay: 0.35 });
+            gsap.from('.hero-card > *', { y: 20, opacity: 0, duration: 1.4, stagger: 0.09, ease: 'expo.out', delay: 0.9 });
+            gsap.from('.hero-social .pill', { x: isMobile() ? 0 : 24, y: isMobile() ? 16 : 0, opacity: 0, duration: 1.4, stagger: 0.07, ease: 'expo.out', delay: 1.0 });
+            gsap.from('.nav', { y: -16, opacity: 0, duration: 1.2, ease: 'expo.out', delay: 0.15 });
 
             const heroScroll = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
             gsap.to('.hero-name .first', { xPercent: -12, ease: 'none', scrollTrigger: heroScroll });
@@ -1243,8 +1249,8 @@
         /* ---------------- Headline + block reveals ---------------- */
         if (!reduceMotion) {
             document.querySelectorAll('.split').forEach((el) => {
-                gsap.from(splitText(el, 'words'), {
-                    y: '0.55em', opacity: 0, duration: 1, stagger: 0.045, ease: 'power3.out',
+                gsap.from(splitText(el, 'mask'), {
+                    yPercent: 110, duration: 1.3, stagger: 0.035, ease: 'expo.out',
                     scrollTrigger: { trigger: el, start: 'top 88%', once: true }
                 });
             });
@@ -1252,17 +1258,40 @@
             ScrollTrigger.batch('.fade-up', {
                 start: 'top 90%', once: true,
                 onEnter: (els) => gsap.to(els, {
-                    opacity: 1, y: 0, duration: 1, stagger: 0.08, ease: 'power3.out', overwrite: true,
-                    onComplete: () => els.forEach((el) => { el.classList.remove('fade-up'); gsap.set(el, { clearProps: 'opacity,transform' }); })
+                    opacity: 1, y: 0, scale: 1, duration: 1.3, stagger: 0.08, ease: 'expo.out', overwrite: true,
+                    onComplete: () => els.forEach((el) => { el.classList.remove('fade-up'); gsap.set(el, { clearProps: 'opacity,transform,scale' }); })
                 })
             });
+
+            ScrollTrigger.batch('.reveal-clip', {
+                start: 'top 85%', once: true,
+                onEnter: (els) => els.forEach((el, i) => {
+                    const inner = el.querySelector('img, .viz');
+                    gsap.fromTo(el, { clipPath: 'inset(100% 0% 0% 0% round 16px)' }, {
+                        clipPath: 'inset(0% 0% 0% 0% round 16px)', duration: 1.5, delay: i * 0.1, ease: 'expo.inOut',
+                        onComplete: () => { el.classList.remove('reveal-clip'); gsap.set(el, { clearProps: 'clipPath' }); }
+                    });
+                    if (inner) gsap.from(inner, { scale: 1.12, duration: 1.8, delay: i * 0.1, ease: 'expo.out' });
+                })
+            });
+
+            /* Scroll-linked depth on every section */
+            const drift = (targets, from, to, trigger) => gsap.utils.toArray(targets).forEach((el) => {
+                gsap.fromTo(el, { y: from }, { y: to, ease: 'none', scrollTrigger: { trigger: trigger || el, start: 'top bottom', end: 'bottom top', scrub: true } });
+            });
+            drift('.sec-head', 50, -30);
+            drift('.statement .container', 70, -40, '.statement');
+            drift('.project-copy', 30, -30);
+            drift('.xp-group-title', 24, -12);
+            gsap.fromTo('.contact-glow', { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, ease: 'none', scrollTrigger: { trigger: '.contact', start: 'top bottom', end: 'top 15%', scrub: true } });
+            gsap.fromTo('.contact .container', { y: 60 }, { y: 0, ease: 'none', scrollTrigger: { trigger: '.contact', start: 'top bottom', end: 'top 25%', scrub: true } });
 
             gsap.fromTo('.about-photo img', { yPercent: -8 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: '#about', start: 'top bottom', end: 'bottom top', scrub: true } });
             document.querySelectorAll('.viz').forEach((v) => {
                 gsap.fromTo(v, { y: 40 }, { y: -40, ease: 'none', scrollTrigger: { trigger: v, start: 'top bottom', end: 'bottom top', scrub: true } });
             });
         } else {
-            document.querySelectorAll('.fade-up').forEach((el) => el.classList.remove('fade-up'));
+            document.querySelectorAll('.fade-up, .reveal-clip').forEach((el) => el.classList.remove('fade-up', 'reveal-clip'));
         }
 
         /* ---------------- Counters ---------------- */

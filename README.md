@@ -1,4 +1,4 @@
-# Ajith A S — AI / ML Engineer Portfolio
+# Ajith A S | AI / ML Intern Portfolio
 
 An interactive portfolio with a WebGL portrait reveal, Lenis smooth scrolling, GSAP scroll animations, and verified credentials.
 
